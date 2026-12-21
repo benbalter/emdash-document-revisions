@@ -190,7 +190,7 @@ importers:
         version: 1.11.3(@types/node@26.6.12)(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1)))
       '@cloudflare/workers-types':
         specifier: ^5.20260930.2
-        version: 5.20261210.1
+        version: 5.20261211.1
       '@types/node':
         specifier: ^26.0.0
         version: 26.6.12
@@ -208,7 +208,7 @@ importers:
     devDependencies:
       '@cloudflare/workers-types':
         specifier: ^5.20260820.1
-        version: 5.20261210.1
+        version: 5.20261211.1
       '@emdash-cms/admin':
         specifier: ^1.1.0
         version: 1.7.1(@atcute/cbor@2.3.8(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)(@date-fns/tz@1.5.0)(@floating-ui/dom@1.8.0)(@tiptap/extensions@3.32.0(@tiptap/core@3.32.0(@tiptap/pm@3.32.0))(@tiptap/pm@3.32.0))(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(echarts@6.1.0)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@6.0.3)(zod@4.6.7)
@@ -238,7 +238,7 @@ importers:
         version: 7.1.10(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1))
       '@emdash-cms/cloudflare':
         specifier: ^1.0.1
-        version: 1.7.1(9ff2ef524379c77bdc62099bf118e731)
+        version: 1.7.1(e59a551ca50ada58c49992c12f54a30a)
       astro:
         specifier: ^7.3.2
         version: 7.4.4(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1)
@@ -260,7 +260,7 @@ importers:
         version: 0.9.12(@emnapi/runtime@1.11.3)(prettier@3.9.10)(typescript@6.0.3)
       '@cloudflare/workers-types':
         specifier: ^5.20260820.1
-        version: 5.20261210.1
+        version: 5.20261211.1
       wrangler:
         specifier: ^4.125.0
         version: 4.173.1(@types/node@26.6.12)(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1)))
@@ -700,8 +700,8 @@ packages:
   '@cloudflare/workers-types@5.20261208.1':
     resolution: {integrity: sha512-ydbxtJZ76JPAYAOsziih9KRqm3V+e7/qdKwPu7hl3yaEbINqwM+QzdzT9Y1o5hhEgUEZANtF2BjCYrFJCZt38w==}
 
-  '@cloudflare/workers-types@5.20261210.1':
-    resolution: {integrity: sha512-Vd0mQBI15mjxeXNt8Md6pALkdVQmVoMzN96TEFQscaku8O//kbYFBQI9KDLMPFNZs2sEFutGhwWgYiS0sfgsGg==}
+  '@cloudflare/workers-types@5.20261211.1':
+    resolution: {integrity: sha512-YRLqA8XVBT78i2GjU6A0Tl+crHfwMegzNRkszSapYAXMQx54xREyFUQ6dmMAqn+KYgOHoCX5nRa1JO8VbLbp7A==}
 
   '@cloudflare/workers-utils@0.64.0':
     resolution: {integrity: sha512-zTdNDrMpMIjDNU1dAT82/oiPbzdZEQLCQ4cW2FahzfPu0TeyjDRvbfk633MCqcu4W+LOAMYixLQv6fzbEzQJAg==}
@@ -4787,7 +4787,7 @@ snapshots:
 
   '@cloudflare/workers-types@5.20261208.1': {}
 
-  '@cloudflare/workers-types@5.20261210.1': {}
+  '@cloudflare/workers-types@5.20261211.1': {}
 
   '@cloudflare/workers-utils@0.64.0(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1)))':
     dependencies:
@@ -5018,11 +5018,11 @@ snapshots:
       - date-fns
       - zod
 
-  '@emdash-cms/cloudflare@1.7.1(9ff2ef524379c77bdc62099bf118e731)':
+  '@emdash-cms/cloudflare@1.7.1(e59a551ca50ada58c49992c12f54a30a)':
     dependencies:
       '@astrojs/cloudflare': 14.4.11(@types/node@26.6.12)(astro@7.4.4(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1))(esbuild@0.28.2)(workerd@1.20261208.1)(wrangler@4.173.1(@types/node@26.6.12)(vitest@5.1.2(@types/node@26.6.12)(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1))))(yaml@2.9.1)
       '@cloudflare/ai-search-snippet': 0.0.42
-      '@cloudflare/workers-types': 5.20261210.1
+      '@cloudflare/workers-types': 5.20261211.1
       astro: 7.4.4(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1)
       emdash: 1.7.1(@astrojs/react@7.1.10(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(vite@8.4.1(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1)))(@atcute/cbor@2.3.8(@atcute/cid@2.5.0))(@atcute/cid@2.5.0)(@atcute/identity@2.0.2(@atcute/lexicons@2.1.1)(typescript@6.0.3))(@date-fns/tz@1.5.0)(@floating-ui/dom@1.8.0)(@tiptap/extensions@3.32.0(@tiptap/core@3.32.0(@tiptap/pm@3.32.0))(@tiptap/pm@3.32.0))(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(astro@7.4.4(@types/node@26.6.12)(esbuild@0.28.2)(yaml@2.9.1))(date-fns@4.4.0)(echarts@6.1.0)(prosemirror-model@1.25.12)(prosemirror-state@1.4.4)(prosemirror-view@1.42.9)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@10.2.2)(typescript@6.0.3)
       jose: 6.2.15
